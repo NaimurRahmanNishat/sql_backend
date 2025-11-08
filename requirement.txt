@@ -1,0 +1,13 @@
+project/
+├── src/
+│   ├── api/
+│   │   └── index.ts
+│   ├── app.ts
+│   ├── config/
+│   │   └── db.ts
+│   └── routes/
+│       └── user.routes.ts
+├── vercel.json
+├── package.json
+├── tsconfig.json
+└── .env
